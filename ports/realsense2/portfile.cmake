@@ -10,6 +10,7 @@ vcpkg_from_github(
         devendor-stb.diff
         fix_openni2.patch
         libusb.diff
+        preserve-process-locale.patch
         disable-network-check.diff
         disable-udev.diff
         # This pkg-config fix targets vcpkg's external dependencies and disabled DDS/rosbag2.
